@@ -1,0 +1,3 @@
+# myarraylist
+
+::: datastructuresuv.myarraylist

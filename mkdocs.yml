@@ -1,0 +1,16 @@
+site_name: Data Structures
+
+use_directory_urls: false
+
+theme:
+  name: material
+
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          options:
+            show_source: true
+            show_root_heading: true
+            show_signature_annotations: true

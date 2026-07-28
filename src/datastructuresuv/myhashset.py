@@ -14,8 +14,7 @@ class MyHashSet(MySet[T]):
 
         Args:
             initialCapacity (int, optional): initial capacity of this hash set
-            loadFactor (float, optional): maximum value of (number of key-value pairs / number of total slots in hash set)
-            before rehashing occurs
+            loadFactor (float, optional): maximum value of (number of key-value pairs / number of total slots in hash set) before rehashing occurs
 
         Raises:
             ValueError: if initialCapacity is negative or loadFactor is nonpositive

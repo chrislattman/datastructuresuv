@@ -19,8 +19,7 @@ class MyHashMap(MyMap[KT, VT]):
 
         Args:
             initialCapacity (int, optional): initial capacity of this hash map. Defaults to 16.
-            loadFactor (float, optional): maximum value of (number of key-value pairs / number of total slots in hash map)
-            before rehashing occurs. Defaults to 0.75.
+            loadFactor (float, optional): maximum value of (number of key-value pairs / number of total slots in hash map) before rehashing occurs. Defaults to 0.75.
 
         Raises:
             ValueError: if initialCapacity is negative or loadFactor is nonpositive

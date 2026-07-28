@@ -17,5 +17,6 @@ uv commands defined by this project:
 - `uv run ruff check --fix` runs a battery of linters through `ruff`
 - `uv run pytest` runs all unit tests and produces a code coverage report in `htmlcov/index.html`
 - `uv build` creates a `.whl` file of the project
+- `uv run mkdocs build` generates HTML documentation of the source code in `site/index.html`
 - `uv sync --upgrade` updates all dependency version numbers in `pyproject.toml`
 - `uv tree --no-dev` outputs the dependency tree of the project, excluding test (dev) dependencies

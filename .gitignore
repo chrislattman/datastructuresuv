@@ -8,6 +8,7 @@ wheels/
 .*_cache
 htmlcov/
 .coverage
+site/
 
 # Virtual environments
 .venv

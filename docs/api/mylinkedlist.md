@@ -1,0 +1,3 @@
+# mylinkedlist
+
+::: datastructuresuv.mylinkedlist
