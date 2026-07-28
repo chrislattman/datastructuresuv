@@ -1,0 +1,57 @@
+[project]
+name = "datastructuresuv"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
+
+[build-system]
+requires = ["uv_build>=0.11.32,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "mypy>=2.3.0",
+    "pytest>=9.1.1",
+    "pytest-cov>=7.1.0",
+    "ruff>=0.16.0",
+]
+
+[tool.ruff]
+# Target version for syntax upgrades
+target-version = "py312"
+# Set line length limits
+line-length = 120
+
+[tool.ruff.lint]
+select = [
+    "F",    # Pyflakes (Core errors)
+    "E",    # Pycodestyle Errors
+    "W",    # Pycodestyle Warnings
+    "I",    # Isort (Import sorting)
+    "UP",   # Pyupgrade (Syntax modernization)
+    "D",    # Pydocstyle (Docstring linting)
+    "F401", # Autoflake (Removes unused imports)
+    "F841", # Autoflake (Removes unused variables)
+]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google" # Options: google, numpy, or pep257
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+ignore_missing_imports = true
+
+[tool.ruff.lint.per-file-ignores]
+# Ignore unused import errors ("F401") specifically inside test files
+"tests/**/*.py" = ["F401"]
+
+[tool.pytest.ini_options]
+# Automatically run coverage on your source directory when running 'pytest'
+addopts = "--cov=src --cov-report=term-missing --cov-report=html"
+
+[tool.coverage.run]
+# Specify your package folder name
+source = ["src"]
